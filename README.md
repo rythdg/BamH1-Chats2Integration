@@ -39,6 +39,6 @@ The notebook runs the LLM calls in steps 5 to 11. The survey has about 50 respon
 4. **Run it on real data.** Load the survey, call the LLM once per unique town and food item, and build a table.
 5. **Analyse.** Heatmaps of region vs ingredient and meal timing vs ingredient. No more LLM calls here, only pandas.
 
-## Troubleshooting
+## Troubleshooting an error
 
-Shout out the error, someone will probably help you. 
+Shout, someone will probably help you. 
